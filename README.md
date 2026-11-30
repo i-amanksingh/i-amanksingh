@@ -6,16 +6,11 @@
 
 <h3>AI Engineer · Quant Developer · Automation Builder</h3>
 
-<p>
-  I build practical AI systems, data-driven tools, and automation that turn complex ideas into useful products.
-</p>
+<p>I build practical AI systems, data-driven tools, and automation that turn complex ideas into useful products.</p>
 
 <p>
-  <a href="https://www.linkedin.com/in/i-amanksingh/">
+  <a href="https://www.linkedin.com/in/aman-singh-a8481b32a/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-00c853?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
-  <a href="mailto:aman.singh@example.com">
-    <img src="https://img.shields.io/badge/Email-Get%20in%20touch-00c853?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=i-amanksingh&label=Profile%20Views&color=00c853&style=for-the-badge" alt="Profile views" />
 </p>
@@ -129,7 +124,7 @@ Interested in AI engineering, quantitative systems, or building useful automatio
 <a href="https://github.com/i-amanksingh">
   <img src="https://img.shields.io/badge/GitHub-Follow-00c853?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="https://www.linkedin.com/in/i-amanksingh/">
+<a href="https://www.linkedin.com/in/aman-singh-a8481b32a/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-00c853?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
