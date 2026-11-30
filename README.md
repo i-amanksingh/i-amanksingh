@@ -94,24 +94,32 @@ A few projects that best represent the kind of problems I enjoy solving.
 | **Data & Storage** | MySQL, MongoDB |
 | **Developer Tools** | Git, GitHub, Docker, Linux, VS Code |
 
-## 📊 GitHub activity
+## 📊 GitHub contribution dashboard
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=i-amanksingh&show_icons=true&bg_color=0D1117&title_color=00FF88&icon_color=00FF88&text_color=C9D1D9&hide_border=true" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=i-amanksingh&layout=compact&bg_color=0D1117&title_color=00FF88&text_color=C9D1D9&hide_border=true" alt="Most used languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=i-amanksingh&theme=github_dark" width="100%" alt="GitHub contribution overview" />
 
-<img src="https://streak-stats.demolab.com?user=i-amanksingh&theme=dark&background=0D1117&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&hide_border=true" alt="GitHub contribution streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=i-amanksingh&theme=github-compact&bg_color=0D1117&color=00FF88&line=00FF88&point=C9D1D9&hide_border=true" alt="GitHub contribution activity graph" />
+<table>
+  <tr>
+    <td>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=i-amanksingh&theme=github_dark" alt="GitHub contribution statistics" />
+    </td>
+    <td>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=i-amanksingh&theme=github_dark&utcOffset=5.5" alt="Most productive coding time" />
+    </td>
+  </tr>
+</table>
 
 </div>
 
-## 🐍 Contribution graph
+## 🐍 Contribution activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/amanksingh678/amanksingh678/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
+<p><strong>Every commit adds a new step. Keep building! 🟢</strong></p>
+
+<img src="https://raw.githubusercontent.com/i-amanksingh/i-amanksingh/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
 
 </div>
 
