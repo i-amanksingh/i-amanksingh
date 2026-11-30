@@ -1,208 +1,136 @@
-<!-- Profile README for i_amanksingh -->
+<!-- Profile README for i-amanksingh -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,100:00c853&height=190&section=header&text=Aman%20Singh&fontSize=56&fontColor=0b1f14&animation=twinkling&fontAlignY=36" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,100:00c853&height=190&section=header&text=Aman%20Singh&fontSize=56&fontColor=0b1f14&animation=twinkling&fontAlignY=36" alt="Aman Singh profile banner" />
+
+<h3>AI Engineer · Quant Developer · Automation Builder</h3>
+
+<p>I build practical AI systems, data-driven tools, and automation that turn complex ideas into useful products.</p>
 
 <p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=2500&pause=900&color=00FF88&center=true&vCenter=true&width=980&lines=AI+Engineer+%7C+Quant+Developer+%7C+Automation+Builder+%7C+Coder" />
-</p>
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=i-amanksingh&label=Profile%20Views&color=00ff88&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/i-amanksingh?label=Followers&style=for-the-badge&color=00ff88" />
-  <a href="https://www.linkedin.com/in/i-amanksingh/">
-    <img src="https://img.shields.io/badge/LinkedIn-Aman%20Singh-00ff88?style=for-the-badge&logo=linkedin&logoColor=0b1f14" />
+  <a href="https://www.linkedin.com/in/aman-singh-a8481b32a/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-00c853?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
-</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/aman-singh-a8481b32a/">🔗 linkedin.com/in/aman-singh-a8481b32a</a>
+  <img src="https://komarev.com/ghpvc/?username=i-amanksingh&label=Profile%20Views&color=00c853&style=for-the-badge" alt="Profile views" />
 </p>
 
 </div>
 
 ---
 
-## 🟩 Green-Screen Console
+## 👋 About
 
-```bash
-$ whoami
-Aman Singh
+I'm a software developer focused on **AI/ML, quantitative analysis, and workflow automation**. I enjoy taking an idea from research to a working implementation—designing the data flow, building the core logic, and refining the user experience.
 
-$ specialization
-AI Engineer | Quant Developer | Automation Builder
+- 🔭 Building AI-powered tools and market-analysis systems
+- 📊 Exploring quantitative finance, technical indicators, and backtesting
+- 🧠 Working with machine learning, deep learning, OCR, and computer vision
+- ⚙️ Interested in reliable automation, APIs, and developer tooling
+- 🌱 Currently expanding my knowledge of distributed systems, Spark, and Databricks
 
-$ focus --now
-AI Trading Systems | Data Science | Automation
+## 🚀 Featured work
 
-$ building --active
-trading bots, backtests, dashboards, OCR systems
-
-$ learning --queue
-Distributed Systems | Spark | Databricks
-```
-
----
-
-## 🧠 About Me
-
-- 🔭 Currently building **AI-powered trading systems**
-- 📈 Interested in **Quantitative Finance & Market Analysis**
-- 🤖 Working on **Machine Learning & Deep Learning**
-- 🖼 Exploring **OCR & Computer Vision**
-- ⚡ Love building **automation tools** and **real-world AI projects**
-- 🌱 Learning **Distributed Systems, Spark & Databricks**
-
----
-
-## 🧰 Tech Stack (Animated)
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn,pandas,numpy,docker,linux,git,github,vscode&theme=dark" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=amanksingh678&theme=matrix&no-frame=true&row=1&column=7" />
-
-</div>
-
-### 💻 Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-00ff88?style=for-the-badge&logo=python&logoColor=0b1f14" />
-  <img src="https://img.shields.io/badge/SQL-00ff88?style=for-the-badge&logo=postgresql&logoColor=0b1f14" />
-  <img src="https://img.shields.io/badge/Java-00ff88?style=for-the-badge&logo=openjdk&logoColor=0b1f14" />
-  <img src="https://img.shields.io/badge/C%2FC%2B%2B-00ff88?style=for-the-badge&logo=c&logoColor=0b1f14" />
-</p>
-
-### 🤖 AI / Data Science
-- **Frameworks:** TensorFlow, PyTorch
-- **Core:** Pandas, NumPy, Scikit-Learn
-- **Vision:** OpenCV
-- **Visualization:** Matplotlib
-
-### ⚙️ Tools
-- Git/GitHub • Docker • Linux • VS Code
-
----
-
-## ⭐ Top 6 Projects (Portfolio)
-
-> **Best Projects (highlight):** Trading Bot • Indic OCR • Screen Solver
+A few projects that best represent the kind of problems I enjoy solving.
 
 <table>
   <tr>
-    <td width="50%">
-      <h3>1) 🥇 Trading Bot (Crypto)</h3>
-      <p><b>Best project</b> — Signal-based crypto trading bot with custom indicators & strategy logic.</p>
-      <p>
-        <a href="https://github.com/amanksingh678/Trading_bot">Repo</a> •
-        <img src="https://img.shields.io/badge/Python-00ff88?style=flat&logo=python&logoColor=0b1f14" />
-      </p>
+    <td width="50%" valign="top">
+      <h3>📈 Crypto Trading Bot</h3>
+      <p>Signal-driven crypto research and trading system using technical indicators, screening logic, and strategy experiments.</p>
+      <p><strong>Focus:</strong> Python · Market data · Backtesting</p>
+      <a href="https://github.com/amanksingh678/Trading_bot">View repository →</a>
     </td>
-    <td width="50%">
-      <h3>2) 🥈 Indic OCR GAN Recognization</h3>
-      <p><b>Best project</b> — OCR + deep learning pipeline for Indic text recognition.</p>
-      <p>
-        <a href="https://github.com/amanksingh678/indic_ocr_gan_recognization">Repo</a> •
-        <img src="https://img.shields.io/badge/Python-00ff88?style=flat&logo=python&logoColor=0b1f14" />
-      </p>
+    <td width="50%" valign="top">
+      <h3>📝 Indic OCR Recognition</h3>
+      <p>OCR and deep-learning pipeline exploring recognition of Indic-language text.</p>
+      <p><strong>Focus:</strong> Python · Deep Learning · OCR</p>
+      <a href="https://github.com/amanksingh678/indic_ocr_gan_recognization">View repository →</a>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3>3) 🥉 Screen Solver (Bundle)</h3>
-      <p><b>Best project</b> — Desktop-style bundled project (Python + QML + HTML) with a product feel.</p>
-      <p>
-        <a href="https://github.com/amanksingh678/Screen_Solver_main_bundle">Repo</a> •
-        <img src="https://img.shields.io/badge/Python-00ff88?style=flat&logo=python&logoColor=0b1f14" />
-        <img src="https://img.shields.io/badge/QML-00ff88?style=flat&logo=qt&logoColor=0b1f14" />
-      </p>
+    <td width="50%" valign="top">
+      <h3>🖥️ Screen Solver</h3>
+      <p>Desktop-oriented application combining Python, QML, and web technologies into a bundled experience.</p>
+      <p><strong>Focus:</strong> Python · QML · HTML</p>
+      <a href="https://github.com/amanksingh678/Screen_Solver_main_bundle">View repository →</a>
     </td>
-    <td width="50%">
-      <h3>4) 📊 SmartStockTracker</h3>
-      <p>AI-driven stock/inventory monitoring with expiry + multi-location warehouse dashboard.</p>
-      <p>
-        <a href="https://github.com/amanksingh678/Aman_Singh_DS_SmartStockTracker">Repo</a> •
-        <img src="https://img.shields.io/badge/Python-00ff88?style=flat&logo=python&logoColor=0b1f14" />
-        <img src="https://img.shields.io/badge/Jupyter-00ff88?style=flat&logo=jupyter&logoColor=0b1f14" />
-      </p>
+    <td width="50%" valign="top">
+      <h3>📦 SmartStockTracker</h3>
+      <p>Inventory-monitoring concept covering expiry tracking and multi-location warehouse visibility.</p>
+      <p><strong>Focus:</strong> Python · Data Analysis · Jupyter</p>
+      <a href="https://github.com/amanksingh678/Aman_Singh_DS_SmartStockTracker">View repository →</a>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3>5) 📈 Breakout Detection Bot</h3>
-      <p>Automated breakout scanner using price action / volume logic.</p>
-      <p>
-        <a href="https://github.com/amanksingh678/Breakout_detection_bot">Repo</a> •
-        <img src="https://img.shields.io/badge/Python-00ff88?style=flat&logo=python&logoColor=0b1f14" />
-      </p>
+    <td width="50%" valign="top">
+      <h3>🔎 Breakout Detection Bot</h3>
+      <p>Market scanner exploring breakout conditions through price action and volume-based signals.</p>
+      <p><strong>Focus:</strong> Python · Technical Analysis</p>
+      <a href="https://github.com/amanksingh678/Breakout_detection_bot">View repository →</a>
     </td>
-    <td width="50%">
-      <h3>6) 🤖 Perplexity Clone Bot</h3>
-      <p>A clone-style AI assistant project (great for GenAI showcase).</p>
-      <p>
-        <a href="https://github.com/amanksingh678/Perplexity_clone_bot">Repo</a> •
-        <img src="https://img.shields.io/badge/GenAI-00ff88?style=flat" />
-      </p>
+    <td width="50%" valign="top">
+      <h3>🤖 Perplexity Clone Bot</h3>
+      <p>An AI assistant project inspired by conversational search and answer-generation workflows.</p>
+      <p><strong>Focus:</strong> Python · Generative AI</p>
+      <a href="https://github.com/amanksingh678/Perplexity_clone_bot">View repository →</a>
     </td>
   </tr>
 </table>
 
----
-
-## 📈 GitHub Analytics
+## 🧰 Technologies
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=i-amanksingh&show_icons=true&bg_color=0D1117&title_color=00FF88&icon_color=00FF88&text_color=C9D1D9&hide_border=true" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=i-amanksingh&layout=compact&bg_color=0D1117&title_color=00FF88&text_color=C9D1D9&hide_border=true" />
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css,react,nodejs,fastapi,tensorflow,pytorch,opencv,sklearn,pandas,numpy,mysql,mongodb,docker,linux,git,github,vscode&theme=dark" alt="Technology stack" />
 
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=i-amanksingh&theme=dark&background=0D1117&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&hide_border=true" />
-</div>
+| Area | Tools and technologies |
+| --- | --- |
+| **Languages** | Python, Java, JavaScript, C/C++, SQL |
+| **AI & Data** | TensorFlow, PyTorch, Scikit-learn, Pandas, NumPy, OpenCV |
+| **Backend & Web** | FastAPI, Flask, REST APIs, React, Node.js |
+| **Data & Storage** | MySQL, MongoDB |
+| **Developer Tools** | Git, GitHub, Docker, Linux, VS Code |
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=i-amanksingh&theme=github-compact&bg_color=0D1117&color=00FF88&line=00FF88&point=C9D1D9&hide_border=true" />
-</div>
-
----
-
-## 🐍 Contribution Snake
+## 📊 GitHub contribution dashboard
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/amanksingh678/amanksingh678/output/github-contribution-grid-snake-dark.svg" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=i-amanksingh&theme=github_dark" width="100%" alt="GitHub contribution overview" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=i-amanksingh&theme=github_dark" width="100%" alt="GitHub contribution statistics" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=i-amanksingh&theme=github_dark&utcOffset=5.5" width="100%" alt="Most productive coding time" />
 
 </div>
 
-## 🌐 Connect
+## 🐍 Contribution activity
 
-<p align="left">
-  <a href="https://github.com/amanksingh678">
-    <img src="https://img.shields.io/badge/GitHub-00ff88?style=for-the-badge&logo=github&logoColor=0b1f14" />
-  </a>
-  <a href="https://www.linkedin.com/in/aman-singh-a8481b32a/">
-    <img src="https://img.shields.io/badge/LinkedIn-00ff88?style=for-the-badge&logo=linkedin&logoColor=0b1f14" />
-  </a>
-</p>
+<div align="center">
 
----
+<p><strong>Every commit adds a new step. Keep building! 🟢</strong></p>
 
-## ⚡ Fun Fact
+<img src="https://raw.githubusercontent.com/i-amanksingh/i-amanksingh/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
 
-```python
-while alive:
-    learn()
-    build()
-    improve()
-```
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,100:003b1f&height=120&section=footer&animation=fadeIn" />
+## 🤝 Let's connect
 
+Interested in AI engineering, quantitative systems, or building useful automation? Feel free to reach out.
+
+<div align="center">
+
+<a href="https://github.com/i-amanksingh">
+  <img src="https://img.shields.io/badge/GitHub-Follow-00c853?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/aman-singh-a8481b32a/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-00c853?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+<br />
+
+<sub>Always learning. Always building. Always improving.</sub>
+
+</div>
