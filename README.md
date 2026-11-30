@@ -100,16 +100,9 @@ A few projects that best represent the kind of problems I enjoy solving.
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=i-amanksingh&theme=github_dark" width="100%" alt="GitHub contribution overview" />
 
-<table>
-  <tr>
-    <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=i-amanksingh&theme=github_dark" alt="GitHub contribution statistics" />
-    </td>
-    <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=i-amanksingh&theme=github_dark&utcOffset=5.5" alt="Most productive coding time" />
-    </td>
-  </tr>
-</table>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=i-amanksingh&theme=github_dark" width="100%" alt="GitHub contribution statistics" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=i-amanksingh&theme=github_dark&utcOffset=5.5" width="100%" alt="Most productive coding time" />
 
 </div>
 
