@@ -17,6 +17,8 @@
 
 ## 👋 About Me
 
+> *I try to solve real-world problems with the best solution.*
+
 I'm a **final-year B.Tech Computer Science student** (AI / Data Science specialization) at **K.R. Mangalam University**, with hands-on **Python backend internship** experience. I like turning messy, real-world problems into working systems: APIs that other services can rely on, data pipelines that run at scale, and automation that saves hours.
 
 Outside of coursework, my main obsession is **algorithmic trading**. I build backtests, live alert bots and data pipelines for **Indian equities (NSE)** and **crypto**, and I care a lot about getting the engineering right: no lookahead bias, safe reconnects, honest backtests.
@@ -63,7 +65,7 @@ class Aman:
 <img src="assets/card-breakout-ml.svg" width="48%" alt="Crypto breakout ML and alert bot" />
 <img src="assets/card-orb-backtests.svg" width="48%" alt="NSE ORB backtesting suite" />
 <img src="assets/card-job-automation.svg" width="48%" alt="Job-hunt automation" />
-<a href="https://github.com/amanksingh678/indic_ocr_gan_recognization"><img src="assets/card-indic-ocr.svg" width="48%" alt="Indic OCR (GAN)" /></a>
+<a href="https://github.com/i-amanksingh/indic_ocr_gan_recognization"><img src="assets/card-indic-ocr.svg" width="48%" alt="Indic OCR (GAN)" /></a>
 
 </div>
 
@@ -76,7 +78,7 @@ class Aman:
 | [Trading Bot](https://github.com/amanksingh678/Trading_bot) | Signal-based crypto bot with custom indicators and strategy logic |
 | [Breakout Detection Bot](https://github.com/amanksingh678/Breakout_detection_bot) | Price-action and volume breakout scanner |
 | [Screen Solver](https://github.com/amanksingh678/Screen_Solver_main_bundle) | Desktop-style bundled app (Python + QML + HTML) |
-| [SmartStockTracker](https://github.com/amanksingh678/Aman_Singh_DS_SmartStockTracker) | Stock/inventory monitoring with expiry tracking and a multi-location warehouse dashboard |
+| [SmartStockTracker](https://github.com/i-amanksingh/real-time-stock-analytics-platform) | Stock/inventory monitoring with expiry tracking and a multi-location warehouse dashboard |
 | [Perplexity Clone Bot](https://github.com/amanksingh678/Perplexity_clone_bot) | Perplexity-style AI assistant (GenAI) |
 
 </details>
@@ -115,12 +117,10 @@ immediate
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=i-amanksingh&show_icons=true&bg_color=0D1117&title_color=00FF88&icon_color=00FF88&text_color=C9D1D9&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=i-amanksingh&layout=compact&bg_color=0D1117&title_color=00FF88&text_color=C9D1D9&hide_border=true" />
-
 <img src="https://streak-stats.demolab.com?user=i-amanksingh&theme=dark&background=0D1117&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&hide_border=true" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=i-amanksingh&theme=github-compact&bg_color=0D1117&color=00FF88&line=00FF88&point=C9D1D9&hide_border=true" />
+<img src="https://img.shields.io/github/followers/i-amanksingh?label=Followers&style=for-the-badge&color=00ff88&labelColor=0d1117" />
+<img src="https://komarev.com/ghpvc/?username=i-amanksingh&label=Profile%20Views&color=00ff88&style=for-the-badge&labelColor=0d1117" />
 
 </div>
 
