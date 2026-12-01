@@ -2,9 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,100:003b1f&height=200&section=header&text=Aman%20Singh&fontSize=58&fontColor=0b1f14&animation=twinkling&fontAlignY=36&desc=Python%20%C2%B7%20Backend%20%C2%B7%20AI%2FML%20%C2%B7%20Algorithmic%20Trading&descSize=18&descAlignY=58&descColor=0b1f14" />
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2600&pause=900&color=00FF88&center=true&vCenter=true&width=900&lines=Final-year+B.Tech+CSE+%28AI+%26+Data+Science%29;Python+backend+dev+%7C+FastAPI+%7C+Flask+%7C+REST+APIs;I+build+trading+bots%2C+data+pipelines+%26+automation;Open+to+fresher+roles+%E2%80%94+available+immediately" alt="typing intro" />
+<img src="assets/banner.svg" alt="Aman Singh - Python, backend, AI/ML, algorithmic trading" width="100%" />
 
 <br/>
 
@@ -15,7 +13,7 @@
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" />
 
 ## 👋 About Me
 
@@ -33,7 +31,7 @@ class Aman:
     status    = "open to fresher / entry-level roles, can join immediately"
 ```
 
----
+<img src="assets/divider.svg" width="100%" />
 
 ## 🛠 What I Work With
 
@@ -54,60 +52,20 @@ class Aman:
 | 📊 **Markets** | Upstox API · ccxt · TradingView · Pine Script |
 | 🧰 **Workflow** | Git/GitHub · Docker · Linux · Agile |
 
----
+<img src="assets/divider.svg" width="100%" />
 
 ## 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📈 Intraday Options Paper-Trading Bot</h3>
-      <p>Automated Opening Range Breakout strategy across ~210 NSE F&amp;O stocks on the Upstox API. WebSocket live feeds, TP/SL with trailing stops, capital compounding, overnight position persistence and reconnect/restart safety.</p>
-      <img src="https://img.shields.io/badge/Python-00ff88?style=flat&logo=python&logoColor=0b1f14" />
-      <img src="https://img.shields.io/badge/Upstox-00ff88?style=flat" />
-      <img src="https://img.shields.io/badge/WebSockets-00ff88?style=flat" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🪙 Multi-Exchange Crypto Data Pipeline</h3>
-      <p>Async OHLCV pipeline (<code>ccxt.async_support</code>) pulling 1m to 1d candles from Binance, Bybit, Bitget and MEXC across ~1,300 symbols, with market-cap enrichment, audit/repair tooling and parallel chunked fetching.</p>
-      <img src="https://img.shields.io/badge/Python-00ff88?style=flat&logo=python&logoColor=0b1f14" />
-      <img src="https://img.shields.io/badge/asyncio-00ff88?style=flat" />
-      <img src="https://img.shields.io/badge/ccxt-00ff88?style=flat" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧪 Crypto Breakout ML + Live Alert Bot</h3>
-      <p>Backtester that generates labeled ML training data from 15m/5m/1m candles with a strict no-lookahead design, built for XGBoost with walk-forward validation. A live resistance-zone breakout alert system and a 4-slot capital allocation simulator sit on top.</p>
-      <img src="https://img.shields.io/badge/Python-00ff88?style=flat&logo=python&logoColor=0b1f14" />
-      <img src="https://img.shields.io/badge/XGBoost-00ff88?style=flat" />
-      <img src="https://img.shields.io/badge/Backtesting-00ff88?style=flat" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🇮🇳 NSE ORB Backtesting Suite</h3>
-      <p>Multi-day ORB backtests with per-day zone recalculation, sector-strength logging, long and short entry logic (resistance rejection, liquidity grabs), plus a sector map covering all ~210 NSE F&amp;O stocks.</p>
-      <img src="https://img.shields.io/badge/Python-00ff88?style=flat&logo=python&logoColor=0b1f14" />
-      <img src="https://img.shields.io/badge/Pandas-00ff88?style=flat&logo=pandas&logoColor=0b1f14" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 Job-Hunt Automation</h3>
-      <p>A LinkedIn job scraper (Playwright + Claude API + Telegram alerts) for automated matching, plus a FormFiller MCP integration that automates Google Form submissions.</p>
-      <img src="https://img.shields.io/badge/Playwright-00ff88?style=flat&logo=playwright&logoColor=0b1f14" />
-      <img src="https://img.shields.io/badge/MCP-00ff88?style=flat" />
-      <img src="https://img.shields.io/badge/Telegram-00ff88?style=flat&logo=telegram&logoColor=0b1f14" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🖼 Indic OCR (GAN)</h3>
-      <p>OCR + deep learning pipeline for Indic text recognition.</p>
-      <a href="https://github.com/amanksingh678/indic_ocr_gan_recognization">View repo →</a>
-      <br/>
-      <img src="https://img.shields.io/badge/Python-00ff88?style=flat&logo=python&logoColor=0b1f14" />
-      <img src="https://img.shields.io/badge/Deep%20Learning-00ff88?style=flat" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+<img src="assets/card-options-bot.svg" width="48%" alt="Intraday options paper-trading bot" />
+<img src="assets/card-crypto-pipeline.svg" width="48%" alt="Multi-exchange crypto data pipeline" />
+<img src="assets/card-breakout-ml.svg" width="48%" alt="Crypto breakout ML and alert bot" />
+<img src="assets/card-orb-backtests.svg" width="48%" alt="NSE ORB backtesting suite" />
+<img src="assets/card-job-automation.svg" width="48%" alt="Job-hunt automation" />
+<a href="https://github.com/amanksingh678/indic_ocr_gan_recognization"><img src="assets/card-indic-ocr.svg" width="48%" alt="Indic OCR (GAN)" /></a>
+
+</div>
 
 <details>
 <summary><b>📂 More projects</b></summary>
@@ -123,7 +81,7 @@ class Aman:
 
 </details>
 
----
+<img src="assets/divider.svg" width="100%" />
 
 ## 💼 Experience & Education
 
@@ -133,7 +91,7 @@ class Aman:
 | 🧑‍💻 **Intern** · *HypeTeck Lifestyle* | Backend development in Python, working in an Agile team |
 | 🎓 **B.Tech CSE (AI / Data Science)** · *K.R. Mangalam University* | Final year |
 
----
+<img src="assets/divider.svg" width="100%" />
 
 ## 🟩 Console
 
@@ -151,7 +109,7 @@ $ availability
 immediate
 ```
 
----
+<img src="assets/divider.svg" width="100%" />
 
 ## 📊 GitHub Stats
 
@@ -166,7 +124,7 @@ immediate
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" />
 
 ## 🐍 Contribution Snake
 
@@ -176,7 +134,7 @@ immediate
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" />
 
 ## 🌐 Let's Connect
 
@@ -193,6 +151,6 @@ while alive:
     ship()
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,100:003b1f&height=120&section=footer&animation=fadeIn" />
+<img src="assets/footer.svg" width="100%" alt="" />
 
 </div>
